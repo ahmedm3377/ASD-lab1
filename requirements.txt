@@ -1,0 +1,2 @@
+# Requirements for National Groceries Product Management System
+# No external dependencies required - uses only Python standard library
